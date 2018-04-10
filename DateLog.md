@@ -15,7 +15,7 @@ DateLog(String dirpath, String filename, Boolean autoComplete=false);
 ```
 Autocomplete:
 ```CSHARP
-String appDataLocalPath = Logspace.appDataLocalPath
+String appDataLocalPath = Logspace.appDataLocalPath;
 String dirpath = appDataLocalPath + @"\myprogram\";
 
 //returns full path, including generated file since autoComplete is set to true, otherwise null
