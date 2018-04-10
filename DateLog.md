@@ -23,7 +23,7 @@ String path = DateLog(dirpath, null, true);
 ```
 Without autocomplete:
 ```CSHARP
-String appDataLocalPath = Logspace.appDataLocalPath
+String appDataLocalPath = Logspace.appDataLocalPath;
 String dirpath = appDataLocalPath + @"\myprogram\";
 
 String path = DateLog(dirpath, "mylog.log", false);
