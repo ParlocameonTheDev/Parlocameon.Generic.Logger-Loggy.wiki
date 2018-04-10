@@ -7,6 +7,7 @@ WHAT NOT TO DO:
 * C:\Users\user\appdatamysoftware\file.log - if using autocomplete, this will be file.logdate.log! Otherwise, it SHOULD be fine if you define filename as null.
 *Don't leave an open path, especially if using autocomplete!!!*
 ***
+#Example
 Finally, an example of it being used.
 ```CSHARP
 //params
