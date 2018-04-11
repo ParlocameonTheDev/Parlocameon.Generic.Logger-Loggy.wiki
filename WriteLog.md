@@ -22,8 +22,8 @@ String path = WriteLog(dirpath, "my.log", "this is my message", Headers.INFO);
 String path = WriteLog(dirpath+@"my.log", null, ip + "CONNECTED", Headers.STATUS);
 //OUTPUT: my.log -> [STATUS]: xx.xxx.xxx.xxxx CONNECTED
 ```
-#Custom Arguments
-##Header types
+# Custom Arguments
+## Header types
 * Headers.None, displays no header before the log.
 * Headers.STATUS, displays a status header, good for starting up applications, etc.
 * Headers.WARNING, good to use for debugging, or logging possible problems.
