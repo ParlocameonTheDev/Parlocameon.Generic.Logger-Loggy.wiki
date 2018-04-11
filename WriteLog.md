@@ -1,9 +1,9 @@
 # Description
 This is used by me to update log files, although I could start it this way. It takes a dirpath and filename like the WriteLog, overridden the same way.
 ***
-Example Path: C:\Users\user\appdatamysoftware\
+Example Path: C:\Users\user\appdata\mysoftware\
 WHAT NOT TO DO: 
-* C:\Users\user\appdatamysoftware
+* C:\Users\user\appdata\mysoftware
 ***
 # Example
 Finally, an example of it being used.
