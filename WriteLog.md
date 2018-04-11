@@ -4,7 +4,6 @@ This is used by me to update log files, although I could start it this way. It t
 Example Path: C:\Users\user\appdatamysoftware\
 WHAT NOT TO DO: 
 * C:\Users\user\appdatamysoftware
-*Don't leave an open path, especially if using autocomplete!!!*
 ***
 # Example
 Finally, an example of it being used.
