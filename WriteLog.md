@@ -16,9 +16,9 @@ String appDataLocalPath = Logspace.appDataLocalPath;
 String dirpath = appDataLocalPath + @"\myprogram\";
 
 //WAYS TO USE
-String path = WriteLog(dirpath, "my.log", "this is my message", Headers.INFO);
+WriteLog(dirpath, "my.log", "this is my message", Headers.INFO);
 //OUTPUT: my.log -> [INFO]: this is my message
-String path = WriteLog(dirpath+@"my.log", null, ip + "CONNECTED", Headers.STATUS);
+WriteLog(dirpath+@"my.log", null, ip + "CONNECTED", Headers.STATUS);
 //OUTPUT: my.log -> [STATUS]: xx.xxx.xxx.xxxx CONNECTED
 ```
 # Custom Arguments
